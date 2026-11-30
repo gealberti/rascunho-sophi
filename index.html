@@ -80,7 +80,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Karla:wght@400;500;600;700&display=swap">
 
-    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- ?v= força o navegador a baixar a versão nova: aumente ao alterar CSS/JS -->
+    <link rel="stylesheet" href="assets/css/style.css?v=2">
     <script>document.documentElement.classList.replace('no-js', 'js');</script>
 </head>
 <body>
@@ -141,7 +142,7 @@
             <a href="#atendimento">Atendimento</a>
             <a href="#espaco">O espaço</a>
             <a href="#sobre">Sobre</a>
-            <a href="#como-funciona">Como funciona</a>
+            <!-- <a href="#como-funciona">Como funciona</a> -->
             <a href="#contato">Contato</a>
             <a class="btn btn--primary btn--sm" href="#contato" data-whatsapp>Agendar horário</a>
         </nav>
@@ -160,7 +161,7 @@
         <a href="#atendimento">Atendimento</a>
         <a href="#espaco">O espaço</a>
         <a href="#sobre">Sobre</a>
-        <a href="#como-funciona">Como funciona</a>
+        <!-- <a href="#como-funciona">Como funciona</a> -->
         <a href="#contato">Contato</a>
     </nav>
     <a class="btn btn--sun" href="#contato" data-whatsapp>
@@ -176,7 +177,6 @@
     <section class="hero" id="inicio">
         <div class="container hero__grid">
             <div class="hero__content">
-                <span class="eyebrow" data-reveal="up">Lorem ipsum dolor</span>
                 <h1 class="hero__title h-xl" data-reveal="up" style="--d:120ms">Vamos construir juntos uma vida <em>digna de ser vivida</em>, alinhada aos seus valores.</h1>
                 <p class="lead" data-reveal="up" style="--d:240ms">Na psicologia clínica, atuo fundamentada na Análise do Comportamento, com ênfase na Terapia de Aceitação e Compromisso (ACT).</p>
 
@@ -192,7 +192,7 @@
                     <svg class="sun" viewBox="0 0 200 200" stroke-width="1.1"><use href="#sun"/></svg>
                 </div>
                 <div class="hero__photo">
-                    <img src="assets/img/hero.webp" alt="Sophia Franco, psicóloga" width="959" height="1280" fetchpriority="high" style="object-position:50% 30%">
+                    <img src="assets/img/hero.webp" alt="Sophia Franco, psicóloga" width="960" height="1200" fetchpriority="high" style="object-position:50% 20%">
                 </div>
                 <div class="hero__badge">
                     <strong>Sophia Franco</strong>
@@ -217,24 +217,22 @@
 
         <div class="container">
             <header class="section-head">
-                <h2 class="pillars__title" data-reveal="up">Atendimento <span class="nowrap">on-line</span> e presencial</h2>
+                <h2 class="pillars__title" data-reveal="up">Atendimento com respeito às particularidades de cada fase da vida</h2>
+                <p class="pillars__sub" data-reveal="up" style="--d:100ms">Online e presencial</p>
             </header>
 
             <div class="pillars__grid">
                 <article class="pillar" data-reveal="up">
                     <span class="pillar__icon"><svg class="icon"><use href="#i-balloon"/></svg></span>
-                    <span class="pillar__num">01</span>
-                    <h3>Infantil</h3>
+                    <h3>Infância</h3>
                 </article>
                 <article class="pillar" data-reveal="up" style="--d:120ms">
                     <span class="pillar__icon"><svg class="icon"><use href="#i-sprout"/></svg></span>
-                    <span class="pillar__num">02</span>
-                    <h3>Adolescentes</h3>
+                    <h3>Adolescência</h3>
                 </article>
                 <article class="pillar" data-reveal="up" style="--d:240ms">
                     <span class="pillar__icon"><svg class="icon"><use href="#i-user"/></svg></span>
-                    <span class="pillar__num">03</span>
-                    <h3>Jovens adultos</h3>
+                    <h3>Vida adulta</h3>
                 </article>
             </div>
         </div>
@@ -253,9 +251,7 @@
     <section class="space section" id="espaco">
         <div class="container">
             <header class="section-head">
-                <span class="eyebrow eyebrow--center" data-reveal="up">O que é este espaço</span>
-                <h2 class="h-lg" data-reveal="up" style="--d:100ms">Lorem ipsum dolor, sit amet elit.</h2>
-                <p class="lead" data-reveal="up" style="--d:200ms">Acredito que a psicoterapia é um espaço para ser quem você é, sem julgamentos e sem precisar entender termos complicados. Por isso, busco que o meu espaço seja acolhedor, leve e autêntico, para que as nossas conversas façam sentido para a sua realidade.</p>
+                <p class="lead" data-reveal="up" style="--d:100ms">Acredito que a psicoterapia é um espaço para ser quem você é, sem julgamentos e sem precisar entender termos complicados. Por isso, busco que o meu espaço seja acolhedor, leve e autêntico, para que as nossas conversas façam sentido para a sua realidade.</p>
             </header>
 
             <div class="cards">
@@ -263,21 +259,18 @@
                     <article class="card">
                         <span class="card__icon"><svg class="icon"><use href="#i-embrace"/></svg></span>
                         <h3>Acolhedor</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
                     </article>
                 </div>
                 <div data-reveal="up" style="--d:140ms">
                     <article class="card">
                         <span class="card__icon"><svg class="icon"><use href="#i-feather"/></svg></span>
                         <h3>Leve</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
                     </article>
                 </div>
                 <div data-reveal="up" style="--d:280ms">
                     <article class="card">
                         <span class="card__icon"><svg class="icon"><use href="#i-star"/></svg></span>
                         <h3>Autêntico</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
                     </article>
                 </div>
             </div>
@@ -294,7 +287,7 @@
                     <svg class="sun spin-slow" viewBox="0 0 200 200" stroke-width="2"><use href="#sun"/></svg>
                 </div>
                 <div class="about__photo">
-                    <img src="assets/img/sobre.jpg" alt="Sophia Franco sorrindo, com a mão apoiada no rosto" width="960" height="1280" loading="lazy" style="object-position:50% 30%">
+                    <img src="assets/img/sobre.jpg" alt="Sophia Franco tomando café em uma caneca verde" width="960" height="1200" loading="lazy" style="object-position:50% 30%">
                 </div>
             </div>
 
@@ -312,6 +305,7 @@
     <!-- =========================================================
          COMO FUNCIONA
          ========================================================= -->
+    <!-- SEÇÃO DESATIVADA (reativar removendo este comentário e o de fechamento abaixo, e os links do menu)
     <section class="steps-section section" id="como-funciona">
         <div class="container">
             <header class="section-head">
@@ -344,6 +338,7 @@
             </div>
         </div>
     </section>
+    -->
 
     <!-- =========================================================
          CONTATO
@@ -354,8 +349,7 @@
                 <div class="cta__ornament" data-reveal="zoom" aria-hidden="true">
                     <svg class="sun spin-slow" viewBox="0 0 200 200" stroke-width="2.2"><use href="#sun"/></svg>
                 </div>
-                <h2 class="h-lg" data-reveal="up" style="--d:100ms">Lorem ipsum dolor<br> sit amet <em>consectetur</em>.</h2>
-                <p class="lead" data-reveal="up" style="--d:200ms">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                <h2 class="h-lg" data-reveal="up" style="--d:100ms">Um espaço para crescer, descobrir e desenvolver <em>novas possibilidades</em>.</h2>
                 <div data-reveal="up" style="--d:300ms">
                     <a class="btn btn--sun" href="#contato" data-whatsapp>
                         <svg class="icon icon--lead"><use href="#i-whatsapp"/></svg> Agendar horário
@@ -365,24 +359,47 @@
                 <ul class="contact-list" data-reveal="up" style="--d:400ms">
                     <li>
                         <svg class="icon"><use href="#i-phone"/></svg>
-                        <a href="tel:+5541920073911">(41) 92007-3911</a>
+                        <span class="contact-list__text">
+                            <span class="contact-list__label">Telefone / WhatsApp</span>
+                            <a href="tel:+5541920073911">(41) 92007-3911</a>
+                        </span>
                     </li>
                     <li>
                         <svg class="icon"><use href="#i-mail"/></svg>
-                        <a href="mailto:psisophia.mental@gmail.com">psisophia.mental@gmail.com</a>
+                        <span class="contact-list__text">
+                            <span class="contact-list__label">E-mail</span>
+                            <a href="mailto:psisophia.mental@gmail.com">psisophia.mental@gmail.com</a>
+                        </span>
                     </li>
                     <li>
                         <svg class="icon"><use href="#i-pin"/></svg>
-                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Visconde%20de%20Guarapuava%2C%203965%2C%20Batel%2C%20Curitiba%20-%20PR" target="_blank" rel="noopener">
-                            Av. Visconde de Guarapuava, 3965 – Conjunto 1<br>Batel, Curitiba/PR
-                        </a>
+                        <span class="contact-list__text">
+                            <span class="contact-list__label">Atendimento presencial</span>
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Visconde%20de%20Guarapuava%2C%203965%2C%20Batel%2C%20Curitiba%20-%20PR" target="_blank" rel="noopener">
+                                Av. Visconde de Guarapuava, 3965 – Conjunto 1<br>Batel, Curitiba/PR
+                            </a>
+                        </span>
+                    </li>
+                    <li>
+                        <svg class="icon"><use href="#i-chat"/></svg>
+                        <span class="contact-list__text">
+                            <span class="contact-list__label">Modalidades</span>
+                            <span>On-line e presencial</span>
+                        </span>
+                    </li>
+                    <li>
+                        <svg class="icon"><use href="#i-user"/></svg>
+                        <span class="contact-list__text">
+                            <span class="contact-list__label">Registro profissional</span>
+                            <span>Sophia Franco · CRP 08/49059</span>
+                        </span>
                     </li>
                 </ul>
             </div>
 
             <div class="cta__media" data-reveal="right" style="--d:150ms">
                 <div class="cta__photo">
-                    <img src="assets/img/contato.webp" alt="Sophia Franco com beca de formatura" width="960" height="1280" loading="lazy" style="object-position:50% 50%">
+                    <img src="assets/img/contato.webp" alt="Sophia Franco sorrindo, apoiada em um banco" width="960" height="1200" loading="lazy" style="object-position:50% 20%">
                 </div>
             </div>
         </div>
@@ -422,6 +439,6 @@
     <svg class="icon"><use href="#i-whatsapp"/></svg>
 </a>
 
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=2" defer></script>
 </body>
 </html>
