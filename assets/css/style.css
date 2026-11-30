@@ -742,7 +742,8 @@ button:focus-visible {
     align-items: center;
 }
 .cta__content { text-align: center; }
-.cta__content .h-lg { max-width: 22ch; margin: 0 auto 32px; text-wrap: balance; }
+.cta__content .h-lg { max-width: 22ch; margin: 0 auto 20px; text-wrap: balance; }
+.cta__content .lead { max-width: 44ch; margin-inline: auto; margin-bottom: 32px; }
 .contact-list {
     display: inline-grid;
     gap: 20px;
