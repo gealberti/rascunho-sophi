@@ -5,8 +5,9 @@ const SITE = {
     whatsapp: '5541920073911', // DDI + DDD + número, só dígitos — (41) 92007-3911
     mensagem: 'Olá, Sophia! Gostaria de agendar uma conversa.',
 
-    // Google Ads: deixe vazio para desligar. Preencha com os dados do painel
-    // (Metas > Conversões > Configurar tag > "Instalar a tag você mesmo").
+    // Google Ads: MANTER VAZIO. As conversões (WhatsApp, telefone e e-mail) já são
+    // medidas pelo Google Tag Manager (GTM-NFF4WWWL, conta Ads 930-942-1311).
+    // Preencher aqui faz cada conversão contar em dobro.
     googleAds: {
         id: '',                // ex.: 'AW-123456789'
         conversaoWhatsapp: '', // rótulo da conversão do clique no WhatsApp, ex.: 'AbC-D_efG-h12_34-567'
